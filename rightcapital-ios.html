@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A RightCapital iOS product design case study on budgeting, transactions and account connection recovery.">
+  <title>RightCapital for iOS — Yingchen Tang</title>
+  <link rel="icon" href="assets/tang-aperture-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="case.css?v=5-spacing">
+  <link rel="stylesheet" href="portfolio-system.css?v=2">
+  <link rel="stylesheet" href="portfolio-unified.css?v=14-mobile">
+  <link rel="stylesheet" href="rightcapital-ios.css?v=1">
+  <script src="portfolio-system.js?v=6" defer></script>
+  <script src="portfolio-ja.js?v=11-mobile" defer></script>
+</head>
+<body class="portfolio-page portfolio-case rightcapital-ios-case" style="--accent:#3957c8">
+  <nav class="case-nav unified-nav" aria-label="Portfolio"><a class="name" href="index.html">Yingchen Tang<span class="site-role">Design Lead</span></a><a class="back" href="index.html#work">Work</a><a class="nav-about" href="about.html">About</a><span class="count">05 / 05</span></nav>
+  <main id="main-content">
+    <header class="case-hero mobile-hero">
+      <div class="mobile-hero-grid">
+        <div>
+          <h1>RightCapital<br>for iOS</h1>
+          <p class="case-statement">Check spending. Find transactions. Resolve account issues.</p>
+          <p class="case-context">RightCapital · Fintech · iOS Product Design</p>
+        </div>
+        <figure class="mobile-hero-image"><img src="assets/rightcapital-ios/hero.jpg" width="1122" height="1402" alt="Hand holding a graphite iPhone displaying the RightCapital dashboard"></figure>
+      </div>
+      <dl class="fact-grid mobile-facts">
+        <div><dt>Role</dt><dd>Product Designer</dd></div>
+        <div><dt>Product</dt><dd>Client-facing iOS app</dd></div>
+        <div><dt>Design scope</dt><dd>UX flows, UI and interaction states</dd></div>
+      </dl>
+    </header>
+    <section class="case-section mobile-intro" aria-labelledby="overview">
+    <div><p class="index">Design challenge</p><h2 id="overview">Make the next step clear.</h2></div>
+    <p class="mobile-lead">A quick check on a phone can turn into a specific question. How much can I still spend? Which transaction explains a change? Is my account data current? The designs give each question a clear starting point and a way to dig deeper.</p>
+  </section>
+
+  <div class="mobile-notes">
+    <div><p class="index">Product context</p><h3>Financial planning between meetings</h3><p>RightCapital’s client app brings financial accounts, budgets, investments, tasks and documents into one place. This case study focuses on what clients can do when they open the app to check on their money.</p></div>
+    <div><p class="index">My contribution</p><h3>Mobile flows and screen states</h3><p>I contributed iOS UX/UI design across budgeting, transaction review and account connection. The work also covered the status cues that tell clients if data needs attention or an action has finished.</p></div>
+  </div>
+
+  <section class="case-section" aria-labelledby="budget-review-title">
+    <div class="section-grid">
+      <header class="section-title"><p class="index">Budgeting</p><h2 id="budget-review-title">Check spending and adjust the plan.</h2></header>
+      <p class="mobile-lead">A client can check how much of this month’s budget is left, review spending over time, and manage the income and expense categories in their plan.</p>
+    </div>
+    <div class="mobile-screens"><figure><button class="mobile-screen" type="button" aria-label="Enlarge Budget summary"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-01.jpg" alt="Monthly budget progress and category-level amounts left or over budget"></button><figcaption>Budget summary</figcaption></figure><figure><button class="mobile-screen" type="button" aria-label="Enlarge Spending activity"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-02.jpg" alt="Monthly spending chart and expense category breakdown"></button><figcaption>Spending activity</figcaption></figure><figure><button class="mobile-screen" type="button" aria-label="Enlarge Review budget categories"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-03.jpg" alt="Income and expense groups in the monthly budget"></button><figcaption>Review budget categories</figcaption></figure></div>
+    <div class="prose mobile-notes">
+      <div><h3>Start with the number people came for</h3><p>The summary puts the current month’s progress and remaining amount at the top. Category cards combine a progress bar with a dollar amount and an explicit “left” or “over” label, so the status is readable without relying on color.</p></div>
+      <div><h3>Give tracking and editing their own spaces</h3><p>Activity answers how spending changed over time. The Budget tab groups editable items into income and expenses and uses a short picker to choose which type to add.</p></div>
+    </div>
+    <div class="prose mobile-decision"><strong>Design decision</strong><p>Keep the overview focused on checking progress. Use a dedicated Budget tab for editing so the main summary stays easy to scan.</p></div>
+  </section>
+
+  <section class="case-section" aria-labelledby="budget-title">
+    <div class="section-grid">
+      <header class="section-title"><p class="index">Transaction history</p><h2 id="budget-title">Find the transaction behind a total.</h2></header>
+      <p class="mobile-lead">Category, date and text search give clients three ways to narrow a long transaction history, depending on what they remember about a purchase.</p>
+    </div>
+    <div class="mobile-screens"><figure><button class="mobile-screen" type="button" aria-label="Enlarge Filter by category"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-04.jpg" alt="Category picker over the transaction list"></button><figcaption>Filter by category</figcaption></figure><figure><button class="mobile-screen" type="button" aria-label="Enlarge Set a date range"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-05.jpg" alt="Custom date-range picker over transaction history"></button><figcaption>Set a date range</figcaption></figure><figure><button class="mobile-screen" type="button" aria-label="Enlarge Review filtered results"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-06.jpg" alt="Transaction list with a custom date range and a search query applied"></button><figcaption>Review filtered results</figcaption></figure></div>
+    <div class="prose mobile-notes">
+      <div><h3>Match the filter to what the client knows</h3><p>Category helps with questions like “How much went to groceries?” A custom date range helps isolate a statement period. Search helps when the client remembers a detail from the transaction description.</p></div>
+      <div><h3>Keep filters close to the history</h3><p>Search, category and date filters sit above the transaction list. Category and date controls open in sheets, keeping the list visible behind them. The selected date range stays above the filtered results so clients can see the period they’re reviewing.</p></div>
+    </div>
+  </section>
+
+  <section class="case-section" aria-labelledby="status-title">
+    <div class="section-grid">
+      <header class="section-title"><p class="index">Account connections</p><h2 id="status-title">Show what needs attention and how to fix it.</h2></header>
+      <p class="mobile-lead">Clients can see that a linked account needs attention, identify the affected connection and open its recovery options.</p>
+    </div>
+    <div class="mobile-screens"><figure><button class="mobile-screen" type="button" aria-label="Enlarge Account-level status"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-07.jpg" alt="Account balances with individual connection status icons"></button><figcaption>Account-level status</figcaption></figure><figure><button class="mobile-screen" type="button" aria-label="Enlarge Affected connections"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-08.jpg" alt="A list identifying accounts with linking errors"></button><figcaption>Affected connections</figcaption></figure><figure><button class="mobile-screen" type="button" aria-label="Enlarge Recovery options"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-09.jpg" alt="Connection error sheet with Fix connection, Delete connection and Cancel actions"></button><figcaption>Recovery options</figcaption></figure></div>
+    <div class="prose mobile-notes">
+      <div><h3>Put status where clients check balances</h3><p>The dashboard surfaces a linking alert and shows status next to account names, giving clients both an overview and account-level context.</p></div>
+      <div><h3>Make the next action explicit</h3><p>The error sheet explains the issue and presents Fix connection, Delete connection and Cancel as distinct choices.</p></div>
+    </div>
+  </section>
+
+  <section class="case-section" aria-labelledby="patterns-title">
+    <div class="section-grid">
+      <header class="section-title"><p class="index">Across the app</p><h2 id="patterns-title">Keep familiar patterns across different tasks.</h2></header>
+      <p class="mobile-lead">The app uses searchable lists for long sets of options, short sheets for choices and clear labels to help clients understand status without leaving the screen.</p>
+    </div>
+    <div class="mobile-screens"><figure><button class="mobile-screen" type="button" aria-label="Enlarge Find an institution"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-10.jpg" alt="Financial institution picker with search and common institutions"></button><figcaption>Find an institution</figcaption></figure><figure><button class="mobile-screen" type="button" aria-label="Enlarge Choose what to add"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-11.jpg" alt="Bottom sheet for adding an income or expense budget category"></button><figcaption>Choose what to add</figcaption></figure><figure><button class="mobile-screen" type="button" aria-label="Enlarge Review upcoming tasks"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-12.jpg" alt="Active tasks grouped into overdue, due soon and future sections"></button><figcaption>Review upcoming tasks</figcaption></figure></div>
+    <div class="prose mobile-notes">
+      <div><h3>Offer a useful starting point</h3><p>Account linking places common institutions under search, giving clients a visible set of choices as soon as they land on the screen.</p></div>
+      <div><h3>Show what needs attention first</h3><p>The task list groups items by urgency and separates current from completed work. The same principle appears on the dashboard, where account and task alerts sit near the financial overview.</p></div>
+    </div>
+  </section>
+
+  <section class="case-section mobile-vault" aria-labelledby="vault-title">
+    <p class="index">Document Vault</p>
+    <h2 id="vault-title">Keep upload status visible in the folder.</h2>
+    <p>A banner above the file list tracks upload progress and clearly signals when an upload completes or fails.</p>
+    <div class="mobile-screens"><figure><button class="mobile-screen" type="button" aria-label="Enlarge Uploading"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-13.jpg" alt="Vault with a progress banner counting uploaded files"></button><figcaption>Uploading</figcaption></figure><figure><button class="mobile-screen" type="button" aria-label="Enlarge Upload complete"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-14.jpg" alt="Vault with a green upload-complete banner"></button><figcaption>Upload complete</figcaption></figure><figure><button class="mobile-screen" type="button" aria-label="Enlarge Upload failed"><img loading="lazy" decoding="async" width="375" height="812" src="assets/rightcapital-ios/screen-15.jpg" alt="Vault with a red upload-failed banner"></button><figcaption>Upload failed</figcaption></figure></div>
+  </section>
+
+  </main>
+  <section class="next-case"><p>Next project</p><a href="design-system.html">Advisor Portal Redesign <span aria-hidden="true">↗</span></a></section>
+  <dialog class="mobile-dialog" aria-labelledby="screen-caption">
+  <form method="dialog"><button type="button" aria-pressed="false" id="screen-zoom">Zoom in</button><button>Close</button></form>
+  <img alt="">
+  <p id="screen-caption"></p>
+</dialog>
+<script>
+const dialog = document.querySelector('dialog');
+const enlarged = dialog.querySelector('img');
+const caption = dialog.querySelector('p');
+const zoomButton = dialog.querySelector('#screen-zoom');
+
+function setZoom(enabled) {
+  dialog.classList.toggle('is-zoomed', enabled);
+  zoomButton.setAttribute('aria-pressed', String(enabled));
+  zoomButton.textContent = enabled ? 'Fit to window' : 'Zoom in';
+  dialog.scrollTop = 0;
+}
+
+zoomButton.addEventListener('click', () => {
+  setZoom(!dialog.classList.contains('is-zoomed'));
+});
+
+document.querySelectorAll('.mobile-screen').forEach((button) => {
+  button.addEventListener('click', () => {
+    const screen = button.querySelector('img');
+    enlarged.src = screen.src;
+    enlarged.alt = screen.alt;
+    caption.textContent = button.nextElementSibling.textContent;
+    setZoom(false);
+    dialog.showModal();
+  });
+});
+
+dialog.addEventListener('click', (event) => {
+  if (event.target === dialog) dialog.close();
+});
+</script>
+</body>
+</html>
